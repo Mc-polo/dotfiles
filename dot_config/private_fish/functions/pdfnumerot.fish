@@ -12,5 +12,5 @@ function pdfnumerot
         set output (string replace -r '\.pdf$' '_numerotu.pdf' $input)
     end
 
-    pdfcpu stamp add -mode text -- "Nipun sivu (%p/%P)" "scale:.6 abs, pos:bc, rot:0" $input $output
+    pdfcpu stamp add --mode text -- "Nipun sivu (%p/%P)" "scale:.6 abs, pos:bc, rot:0" $input $output
 end
